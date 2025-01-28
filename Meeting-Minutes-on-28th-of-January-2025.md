@@ -1,2 +1,2 @@
 Issues Reviewed Today
-#9
+[#9](https://github.com/The-Newton-Sixth-Form/github-playground/issues/9)
