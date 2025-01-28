@@ -1,1 +1,1 @@
-// Placeholder
+[Meeting Minutes on 28th of January 2025](https://github.com/The-Newton-Sixth-Form/github-playground/wiki/Meeting-Minutes-on-28th-of-January-2025)
